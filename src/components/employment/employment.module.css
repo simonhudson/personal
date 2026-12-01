@@ -1,0 +1,39 @@
+.employment {}
+.wrap {}
+
+.job__item {
+    padding: var(--spacing-md) 0;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-default);
+
+    &:not(:last-of-type) {
+        border-bottom: 1px solid var(--palette-border);
+    }
+
+    @media screen and (min-width: 768px) {
+        flex-direction: row;
+        gap: var(--spacing-md);
+    }
+
+}
+.job__img {
+    width: 150px;
+    height: auto;
+    max-width: 150px;
+}
+.job__content {}
+
+.job__employer {
+    font-size: calc(var(--font-size) * 1.1);
+    margin-bottom: var(--spacing-xs);
+}
+
+.job__tech-list {
+
+    li {
+        display: inline-block;
+        list-style: none;
+    }
+
+}

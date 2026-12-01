@@ -1,5 +1,9 @@
 :root {
-    --palette-brand: #ff9a00;
+
+	--palette-orange: #ff9a00;
+	--palette-lime: #a6d63a;
+
+    --palette-brand: var(--palette-lime);
 	--palette-brand-75: rgb(from var(--palette-brand) r g b / 0.75);
 	--palette-brand-50: rgb(from var(--palette-brand) r g b / 0.5);
 	--palette-brand-25: rgb(from var(--palette-brand) r g b / 0.25);
