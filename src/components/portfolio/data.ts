@@ -1,6 +1,8 @@
 import { slugify } from '@/src/utilities/slugify';
 
 const ASTRO = 'Astro';
+const BETTER_AUTH = 'Better Auth';
+const BOOTSTRAP = 'Bootstrap';
 const CSS = 'CSS';
 const CSS_MODULES = 'CSS Modules';
 const EXPRESS_JS = 'Express.js';
@@ -11,8 +13,10 @@ const JQUERY = 'jQuery';
 const MONGO_DB = 'MongoDB';
 const NEXT_JS = 'Next.js';
 const NODE_JS = 'Node.js';
+const POSTGRESQL = 'PostgreSQL';
 const REACT = 'React';
 const SASS = 'Sass';
+const SEND_GRID = 'SendGrid';
 const STYLED_COMPONENTS = 'Styled Components';
 const TAILWIND = 'Tailwind';
 const TYPESCRIPT = 'TypeScript';
@@ -69,6 +73,27 @@ const BUILT_WITH = 'Built with';
 
 const projectsBase = [
 	{
+		title: 'MedTracker',
+		client: 'Personal',
+		description: `Our family was looking for a way to track and manage whenever we had to give medication to our children. The usual process involved individual notes on our phones, messages to let each other know that we'd given them something. It was all a bit chaotic and prone to errors, so I built a small little app to centralise it all. Parents are able to log in and see the medication history in one place, and when a new medication is given, both parents are alerted via email.`,
+		link: 'https://medtrackerdemo-simonhudson.vercel.app/',
+		meta: [
+			{
+				title: MADE_WITH,
+				items: [NEXT_JS, POSTGRESQL, BETTER_AUTH, BOOTSTRAP, SEND_GRID],
+			},
+			{
+				title: TESTED_WITH,
+				items: [JEST, REACT_TESTING_LIBRARY],
+			},
+			{
+				title: BUILT_WITH,
+				items: [VERCEL],
+			},
+		],
+		date: '2026',
+	},
+	{
 		title: 'Hire a Wheelchair',
 		client: 'British Red Cross',
 		description: `One of the largest pieces of work undertaken on British Red Cross site was to rebuild the wheelchair hire journey.`,
@@ -87,7 +112,7 @@ const projectsBase = [
 				items: [...BRC_BUILT_WITH, WORLDPAY],
 			},
 		],
-		date: '2024 -present',
+		date: '2026',
 	},
 	{
 		title: 'Web Platform',
@@ -171,6 +196,7 @@ const projectsBase = [
 			},
 		],
 		date: '2019',
+		omit: true,
 	},
 	{
 		title: 'NHS Choices',
@@ -189,6 +215,7 @@ const projectsBase = [
 			},
 		],
 		date: '2009 - 2013',
+		omit: true,
 	},
 	{
 		title: 'Autocomplete',
@@ -210,6 +237,7 @@ const projectsBase = [
 			},
 		],
 		date: '2023',
+		omit: true,
 	},
 	{
 		title: 'To-Do List',
@@ -231,6 +259,7 @@ const projectsBase = [
 			},
 		],
 		date: '2023',
+		omit: true,
 	},
 ];
 
